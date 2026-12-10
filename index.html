@@ -169,7 +169,7 @@ footer a{color:#B9C6DB}
     <div>
       <span class="kicker" id="kicker">For people with a job, a family and no time</span>
       <h1 id="h1">Full-time job. Full-time dad. Still built a seven-figure wholesale company in its first full year.<span class="star">*</span></h1>
-      <p class="lead">Deal Lab is the exact system behind it: motivated sellers who call <em>you</em>, an AI lead manager that never misses a follow-up, and a 4-person team that closes. If you're serious about starting a real estate investment and wholesale company, apply for a free 15-minute call with me.</p>
+      <p class="lead">Deal Lab is the exact system behind it: motivated sellers who call <em>you</em>, an AI lead manager that never misses a follow-up, and a 4-person team that closes. If you're serious about starting a real estate investment and wholesale company, apply for a free 30-minute strategy call with me.</p>
       <div class="cta-row">
         <a class="btn" href="#apply">Apply for a call with Jorge
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
@@ -271,7 +271,7 @@ footer a{color:#B9C6DB}
     <h2>How it works</h2>
     <div class="steps">
       <div class="step"><div class="n">1</div><h3>Apply in 2 minutes</h3><p>A few quick questions so I know where you're starting from.</p></div>
-      <div class="step"><div class="n">2</div><h3>Talk with me for 15</h3><p>We look at your time, budget and goals, and I tell you honestly if this fits.</p></div>
+      <div class="step"><div class="n">2</div><h3>Talk with me for 30</h3><p>We look at your time, budget and goals, and I tell you honestly if this fits.</p></div>
       <div class="step"><div class="n">3</div><h3>Get your plan</h3><p>If it's a fit, you can join our founding group starting in February. Seats are limited so every student gets real attention.</p></div>
     </div>
   </div>
@@ -317,7 +317,7 @@ footer a{color:#B9C6DB}
       <h2>Apply for a call with Jorge</h2>
       <p class="sub" style="color:#C9D5E8">Five quick questions. I read every application myself.</p>
       <ul class="checks" style="margin-top:28px">
-        <li style="background:var(--navy2);border-color:rgba(255,255,255,.12)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#6FA8FF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Free 15-minute call</span></li>
+        <li style="background:var(--navy2);border-color:rgba(255,255,255,.12)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#6FA8FF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Free 30-minute strategy call</span></li>
         <li style="background:var(--navy2);border-color:rgba(255,255,255,.12)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#6FA8FF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>An honest read on whether this fits you</span></li>
         <li style="background:var(--navy2);border-color:rgba(255,255,255,.12)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#6FA8FF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Your first steps, even if it doesn't</span></li>
       </ul>
@@ -378,7 +378,7 @@ footer a{color:#B9C6DB}
 
       <div class="q done" data-key="booked">
         <h3>You're in. Pick a time with Jorge.</h3>
-        <p>Grab a 15-minute slot now while you're here. Calls fill up fast once ads are running.</p>
+        <p>Grab a 30-minute slot now while you're here. Calls fill up fast once ads are running.</p>
         <a class="btn" id="book" href="#apply">Choose a time</a>
         <p class="fine" style="margin-top:14px">Can't find a time? Reply to the text you'll get and we'll work one out.</p>
       </div>
@@ -411,7 +411,7 @@ footer a{color:#B9C6DB}
 {
   // ---- Deploy settings: fill these in when the page goes live ----
   const CONFIG = {
-    WEBHOOK_URL: "",   // GHL inbound-webhook URL (workflow creates the contact, tags it, alerts Jorge)
+    WEBHOOK_URL: "https://automations.buyinghero.com/webhook/deallab-apply",   // GHL inbound-webhook URL (workflow creates the contact, tags it, alerts Jorge)
     CALENDAR_URL: "https://api.leadconnectorhq.com/widget/booking/S4vCq372ESCSJOf4014a",  // GHL booking link for qualified applicants
     PIXEL_ID: ""       // Meta pixel id: fires Lead on submit, Schedule on "Choose a time"
   };
