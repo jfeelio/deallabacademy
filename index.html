@@ -340,7 +340,7 @@ footer a{color:#B9C6DB}
       <details><summary>Do I need a lot of money to start?</summary><p>You need a marketing budget. Inbound leads cost money; that's the trade for not cold calling all day. On the call we'll figure out what's realistic for you, and what to do first if the budget isn't there yet.</p></details>
       <details><summary>I'm not in Miami. Does it work in my market?</summary><p>The system isn't Miami-specific. Mail, PPC, AI follow-up and underwriting work the same way elsewhere, but your costs and prices will be different. Wholesaling rules also vary by state, so check yours with a local real estate attorney.</p></details>
       <details><summary>Is this a guarantee I'll make money?</summary><p>No. Those are our results, not a promise of yours. What you make depends on your market, your budget and your work.</p></details>
-      <details><summary>What happens after I apply?</summary><p>If it looks like a fit, you'll pick a time on my calendar right away. If it's not the right time yet, you'll get our free tools so you can start the right way.</p></details>
+      <details><summary>What happens after I apply?</summary><p>You'll pick a time on my calendar right away. Your answers help me prep, so the 30 minutes are about your situation, not a sales script.</p></details>
     </div>
   </div>
 </section>
@@ -492,7 +492,9 @@ footer a{color:#B9C6DB}
   back.addEventListener('click', () => { i = Math.max(0, i - 1); show(asked[i].dataset.key); });
 
   const params = new URLSearchParams(location.search);
-  const qualified = () => answers.budget !== 'under-1k' && answers.ready !== 'no' && answers.hours !== 'under-5';
+  // 2026-12-15 Jorge: no screening, everyone gets the calendar. Answers still go to GHL for call prep.
+  // Old rule (to restore): answers.budget !== 'under-1k' && answers.ready !== 'no' && answers.hours !== 'under-5'
+  const qualified = () => true;
 
   form.addEventListener('submit', async (e) => {
     e.preventDefault();
